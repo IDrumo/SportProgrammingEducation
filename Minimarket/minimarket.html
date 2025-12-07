@@ -1,0 +1,122 @@
+<html>
+  <head>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Comic+Relief:wght@400;700&family=Great+Vibes&family=Pacifico&family=Playwrite+DK+Loopet:wght@100..400&family=Saira:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+      .product_card img {
+        width: 200px;
+        border-radius: 10px;
+      }
+      .product_card button {
+        background-color: green;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 10px;
+        width: 100%;
+      }
+      .product_card {
+        background-color: rgb(168, 159, 142);
+        width: 200px;
+        padding: 10px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .products{
+        display: flex;
+        padding: 40px;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+      }
+      body{
+        text-align: center;
+        background-color: rgb(249, 236, 220);
+        font-family: "Source Sans 3";
+      }
+      .backet button{
+        background-color: rgb(200, 55, 55);
+        color: aliceblue;
+        border:none;
+        border-radius: 10px;
+        padding: 10px;
+      }
+      .backet{
+        background-color: rgb(168, 159, 142);
+        width: 200px;
+        padding: 10px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .backet_container{
+        display: flex;
+        margin: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>WildSweets</h1>
+
+    <div class="products">
+      <div class="product_card">
+        <img
+          src="https://images.gastronom.ru/Ie4IF31qj8EBRBK4NsK0nd3o73DgwVrsyvv6xh-Jr4o/pr:recipe-cover-image/g:ce/rs:auto:0:0:0/L2Ntcy9hbGwtaW1hZ2VzL2MwYmU2Njg4LTFkNjgtNDUwMy04MmEwLWE0NDc1ZTFhODM0Ny5qcGc.webp"
+        />
+        <h3>Брауни</h3>
+        <p>Цена: 500 руб.</p>
+        <button>Купить</button>
+      </div>
+
+      <div class="product_card">
+        <img
+          src="https://grill-bbq.ru/wp-content/uploads/2024/08/american-cookie-cover.jpg"
+        />
+        <h3>Печенье</h3>
+        <p>Цена: 150 руб.</p>
+        <button>Купить</button>
+      </div>
+
+      <div class="product_card">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLe9qXR0pWE2WYWhqz-NayJO9gXN3t_pxrZQ&s"
+        />
+        <h3>Чизкейк</h3>
+        <p>Цена: 900 руб.</p>
+        <button>Купить</button>
+      </div>
+
+      <div class="product_card">
+        <img
+          src="https://foodmood.ru/upload/iblock/e72/e72aefeeab5194ca9682bd7d73e4a54c.jpg"
+        />
+        <h3>Синабон</h3>
+        <p>Цена: 700 руб.</p>
+        <button>Купить</button>
+      </div>
+
+      <div class="product_card">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR70dKfTB2n-c8YTdPMvVhC49tVEsu6f0FBqA&s"
+        />
+        <h3>Вишневый пирог</h3>
+        <p>Цена: 1200 руб.</p>
+        <button>Купить</button>
+      </div>
+    </div>
+
+    <div class="backet_container">
+        <div class="backet">
+            <h3>Корзина</h3>
+            <p>Итого: 0 руб.</p>
+            <button>Очистить корзину</button>
+        </div>
+    </div>
+  </body>
+</html>
